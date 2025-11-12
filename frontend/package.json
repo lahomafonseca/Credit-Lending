@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
+  "author": "lahomafonseca",
   "scripts": {
     "clean": "rimraf .next",
     "dev": "npm run clean && npm run genabi && next dev --turbopack",
