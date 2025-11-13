@@ -1,6 +1,7 @@
 {
   "name": "credit-lending-backend",
   "description": "Backend for Credit Lending Platform using FHEVM",
+  "author": "lahomafonseca",
   "version": "0.1.0",
   "engines": {
     "node": ">=20",
