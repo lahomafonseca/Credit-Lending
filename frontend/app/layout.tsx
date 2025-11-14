@@ -5,6 +5,7 @@ import { Providers } from "./providers";
 export const metadata: Metadata = {
   title: "Credit Lending Platform - FHEVM",
   description: "Privacy-preserving credit lending platform using Zama FHEVM",
+  keywords: ["FHEVM", "credit lending", "privacy", "encryption"],
 };
 
 export default async function RootLayout({
