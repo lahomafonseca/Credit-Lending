@@ -9,7 +9,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@fhevm/solidity": "^0.9.1",
+    "@fhevm/solidity": "^0.9.1", // FHEVM Solidity library for encrypted computations
     "encrypted-types": "^0.0.4"
   },
   "repository": {
